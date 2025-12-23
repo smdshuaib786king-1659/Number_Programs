@@ -1,0 +1,1 @@
+print(list(map(lambda num:num**2 ,range(10,20))))
